@@ -4,10 +4,11 @@ One row per Insights article and Briefing item. Update it in every PR that adds 
 From 20 Nov 2026 every new article and Briefing item is published in EN, AR and ZH on the same day; older items are translated in batches.
 "Date" is the item's own date (for Briefing, the source's publication date); rows are ordered by the day each item was added to the site, newest first.
 
-Done: 13 of 45.
+Done: 14 of 46.
 
 | Slug | Type | Chinese done | Date | Chinese added |
 |---|---|---|---|---|
+| `fra-insurers-prior-consent-personal-data-disclosure` | Briefing | yes | 2026-11-29 | 2026-11-30 |
 | `uae-fta-corporate-tax-loss-transfer-clarifications` | Briefing | yes | 2026-11-27 | 2026-11-28 |
 | `safe-agreements-startup-financing` | Insights | yes | 2026-11-28 | 2026-11-28 |
 | `iasb-ifrs-16-post-implementation-review-completed` | Briefing | yes | 2026-11-23 | 2026-11-26 |
