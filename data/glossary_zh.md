@@ -92,6 +92,7 @@ that uses them). Rules: CLAUDE.md, "Chinese (zh-Hans)".
 | Post-implementation Review / work plan / narrow-scope project | 实施后审查 / 工作计划 / 范围有限的项目 |
 | cryptoassets / cryptocurrencies / stablecoins / cash equivalents | 加密资产 / 加密货币 / 稳定币 / 现金等价物 |
 | fair value through profit or loss / rent concessions | 以公允价值计量且其变动计入损益 / 租金减让 |
+| IFRS for SMEs Accounting Standard / SME / investment entity / Exposure Draft | 《中小主体国际财务报告准则》（IFRS for SMEs） / 中小主体 / 投资主体 / 征求意见稿 |
 | IFRS 16 Leases / IFRS 17 Insurance Contracts / IAS 7 Statement of Cash Flows / IAS 38 Intangible Assets | IFRS 16《租赁》 / IFRS 17《保险合同》 / IAS 7《现金流量表》 / IAS 38《无形资产》 |
 | Project Summary and Feedback Statement / Request for Information / comment letter | 项目摘要及反馈声明 / 信息征询 / 意见函 |
 | lessee / lease-related cash outflows / Statement of Cash Flows and Related Matters project | 承租人 / 租赁相关现金流出 / “现金流量表及相关事项”项目 |
