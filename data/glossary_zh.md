@@ -26,6 +26,7 @@ that uses them). Rules: CLAUDE.md, "Chinese (zh-Hans)".
 | Egyptian Accounting Standards / Chinese Accounting Standards | 埃及会计准则 / 中国企业会计准则 |
 | IFRS / IFRS 9 / expected credit loss (ECL) | 国际财务报告准则（IFRS） on first use on a page, then IFRS / IFRS 9 / 预期信用损失（ECL） |
 | corporate income tax / VAT / withholding tax / stamp duty / payroll tax | 企业所得税 / 增值税 / 预扣税 / 印花税 / 薪资税 |
+| Tax Consultation Platform (ETA) / simplified tax regime / capital gains tax / tax facilitation package | 税务咨询平台 / 简易税制 / 资本利得税 / 税收便利措施包 |
 | e-invoice / e-receipt | 电子发票 / 电子收据 |
 | Egyptian Tax Authority / tax inspection / estimated assessment | 埃及税务局（埃及税务机关）/ 税务稽查 / 核定征收 |
 | tax treaty / tax residence certificate | 税收协定（中埃税收协定）/ 税收居民身份证明 |
