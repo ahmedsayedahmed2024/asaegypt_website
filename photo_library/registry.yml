@@ -262,3 +262,10 @@ photos:
   library: economy/doha-skyline-night
   dhash: 0058262b2b211302
   sha256: 9173e30ee75866fb025c15e62210b5729e193d72e20157ed0d8c40e371d961c5
+- used_by: news:eta-tax-consultation-platform-launch
+  site: Wikimedia Commons
+  source: https://commons.wikimedia.org/wiki/File:White_work_table_with_notes,_smartphone_and_laptop_(Unsplash).jpg
+  photographer: JESHOOTS.COM
+  licence: CC0
+  dhash: 9183478daf2e20c0
+  sha256: 97defebe4cf8b5515232b224205420e492434177f4c168d21a4bf2da522e0d73
