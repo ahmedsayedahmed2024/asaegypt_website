@@ -21,8 +21,8 @@
         {% if b[0]=='h' %}{% set ns.h = ns.h + 1 %}<h2 id="s{{ ns.h }}">{{ b[1] }}</h2>
         {% elif b[0]=='h3' %}<h3>{{ b[1] }}</h3>
         {% elif b[0]=='p' %}<p>{{ b[1] }}</p>
-        {% elif b[0]=='ul' %}<ul>{% for x in b[1] %}<li>{{ x }}</li>{% endfor %}</ul>
-        {% elif b[0]=='ol' %}<ol style="padding-inline-start:22px;margin-bottom:1.2em">{% for x in b[1] %}<li style="margin-bottom:8px">{{ x }}</li>{% endfor %}</ol>
+        {% elif b[0]=='ul' %}<ul>{% for x in b[1] %}<li>{% if x is string %}{{ x }}{% else %}{{ x[0] }}<ul class="sub">{% for y in x[1] %}<li>{{ y }}</li>{% endfor %}</ul>{% endif %}</li>{% endfor %}</ul>
+        {% elif b[0]=='ol' %}<ol style="padding-inline-start:22px;margin-bottom:1.2em">{% for x in b[1] %}<li style="margin-bottom:8px">{% if x is string %}{{ x }}{% else %}{{ x[0] }}<ul class="sub">{% for y in x[1] %}<li>{{ y }}</li>{% endfor %}</ul>{% endif %}</li>{% endfor %}</ol>
         {% elif b[0]=='note' %}<div class="callout"><b>{{ b[1] }}</b>{{ b[2] }}</div>
         {% elif b[0]=='links' %}<ul>{% for label, url in b[1] %}<li><a href="{{ url }}" target="_blank" rel="noopener">{{ label }}</a></li>{% endfor %}</ul>
         {% elif b[0]=='table' %}<div class="tbl"><table><thead><tr>{% for c in b[1] %}<th>{{ c }}</th>{% endfor %}</tr></thead><tbody>{% for r in b[2] %}<tr>{% for c in r %}<td>{{ c }}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>

@@ -388,6 +388,9 @@ html[lang="ar"] .site-footer h4{letter-spacing:0;font-size:.95rem}
 .prose ul{margin:0 0 1.2em;padding-inline-start:0;list-style:none}
 .prose ul li{position:relative;padding-inline-start:26px;margin-bottom:10px}
 .prose ul li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:10px;height:9px;background:var(--blue);clip-path:polygon(25% 0,75% 0,100% 50%,75% 100%,25% 100%,0 50%)}
+.prose ul.sub{margin:8px 0 0}
+.prose ul.sub li{margin-bottom:6px}
+.prose ul.sub li::before{width:8px;height:7px;top:.68em;opacity:.7}
 .side-card{background:var(--graphite);color:var(--soft);padding:34px;border-radius:var(--radius);position:sticky;top:110px;overflow:hidden}
 .side-card h3{color:#fff;margin-bottom:16px}
 .side-card ul{list-style:none;display:grid;gap:14px;margin-bottom:26px}
