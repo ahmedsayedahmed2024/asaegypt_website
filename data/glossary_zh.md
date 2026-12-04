@@ -62,6 +62,7 @@ that uses them). Rules: CLAUDE.md, "Chinese (zh-Hans)".
 | Egypt / GCC / Global (Briefing regions) | 埃及 / 海湾地区 / 全球 |
 | AI & Technology / Economy / Tax / Reporting / Advisory / Startups / Professional guides (Insights) | 人工智能与技术 / 经济 / 税务 / 财务报告 / 咨询 / 初创企业 / 专业指南 |
 | IAASB | 国际审计与鉴证准则理事会（IAASB） on first use |
+| IESBA / International Code of Ethics for Professional Accountants (including International Independence Standards) / CFO | 国际会计师职业道德准则理事会（IESBA） on first use / 《国际职业会计师职业道德守则（包含国际独立性准则）》 / 首席财务官 |
 | PCAOB | 美国公众公司会计监督委员会（PCAOB） on first use |
 | ISA 240 (Revised) | ISA 240（修订版） |
 | audit evidence / population / sampling / journal entry | 审计证据 / 总体 / 抽样 / 会计分录 |

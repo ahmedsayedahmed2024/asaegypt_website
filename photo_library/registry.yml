@@ -269,3 +269,10 @@ photos:
   licence: CC0
   dhash: 9183478daf2e20c0
   sha256: 97defebe4cf8b5515232b224205420e492434177f4c168d21a4bf2da522e0d73
+- used_by: news:iesba-cfo-ethical-challenges-report
+  site: Wikimedia Commons
+  source: https://commons.wikimedia.org/wiki/File:Quiet_meeting_room_(Unsplash).jpg
+  photographer: Breather
+  licence: CC0
+  dhash: 0a0232b22b0d2bb2
+  sha256: 12f377a6419cb78e5490a3782593abd65b0559313ffa65acf56acf611a59eaf4
