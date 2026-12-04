@@ -4,10 +4,11 @@ One row per Insights article and Briefing item. Update it in every PR that adds 
 From 20 Nov 2026 every new article and Briefing item is published in EN, AR and ZH on the same day; older items are translated in batches.
 "Date" is the item's own date (for Briefing, the source's publication date); rows are ordered by the day each item was added to the site, newest first.
 
-Done: 17 of 49.
+Done: 18 of 50.
 
 | Slug | Type | Chinese done | Date | Chinese added |
 |---|---|---|---|---|
+| `post-quantum-cryptography-plan-not-panic` | Insights | yes | 2026-12-04 | 2026-12-04 |
 | `iesba-cfo-ethical-challenges-report` | Briefing | yes | 2026-12-03 | 2026-12-04 |
 | `eta-tax-consultation-platform-launch` | Briefing | yes | 2026-11-26 | 2026-12-02 |
 | `iasb-ifrs-for-smes-consolidation-exception` | Briefing | yes | 2026-11-30 | 2026-12-01 |

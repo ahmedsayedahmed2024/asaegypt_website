@@ -284,6 +284,7 @@ It refuses a photo already used (same source URL or the same image, even resized
 - **Every item needs an official source link** (see rule 12 above).
 - **Facts and numbers must match the source exactly.** Do not add facts, dates or figures that are not in the source.
 - **Items with a `note` (impact or tech) always go through a pull request for Ahmed's approval.**
+- Do not publish Briefing items on the December 2026 US warning about post-quantum cryptography (NSA/CISA statements, joint statement of eight technology companies). The topic is covered only by the Insights article /insights/post-quantum-cryptography-plan-not-panic/.
 
 ## ASA NEXT
 - Content for juniors in their first five years in audit, tax and advisory.

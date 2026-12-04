@@ -118,6 +118,11 @@ that uses them). Rules: CLAUDE.md, "Chinese (zh-Hans)".
 | venture capital / offshore holding company / flip | 风险投资 / 境外控股公司 / 架构翻转（Flip） |
 | escrow agent / MCDR | 托管执行人（Escrow Agent） / 埃及清算、存管与中央登记公司（MCDR） |
 | Bookkeeping Manager / Deputy Bookkeeping Manager | 记账部经理 / 记账部副经理 |
+| post-quantum cryptography / harvest now, decrypt later / public-key cryptography | 后量子密码 / 先收集、后解密 / 公钥密码 |
+| multi-factor authentication / risk register | 多因素认证 / 风险清单 |
+| US National Security Agency (NSA) / Cybersecurity and Infrastructure Security Agency (CISA) / Office of the National Cyber Director | 美国国家安全局（NSA） / 网络安全和基础设施安全局（CISA） / 国家网络总监办公室 |
+| US National Institute of Standards and Technology (NIST) / national security systems | 美国国家标准与技术研究院（NIST） / 国家安全系统 |
+| ISA 315 (Revised 2019) / IT environment / general IT controls | 《国际审计准则第 315 号（2019 年修订）》 / 信息技术环境 / 信息技术一般控制 |
 
 ## ASA Hexagon (fixed, never change)
 

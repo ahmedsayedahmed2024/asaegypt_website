@@ -44,6 +44,16 @@ CATEGORIES = {
 }
 
 ARTICLES = [
+ dict(slug="post-quantum-cryptography-plan-not-panic", minutes=5,
+      added="2026-12-04", added_at="17:31",
+      date="2026-12-04", author_en="Ahmed Sayed Ahmed", author_ar="أحمد سيد أحمد",
+      role_en="Managing Partner", role_ar="الشريك المدير",
+      category="ai-tech",
+      seo_desc=("US agencies and major tech companies warn that recent AI discoveries affect some cryptographic systems. We set out six steps finance leaders can start on now.", None),
+      title=("Post-quantum cryptography: a risk to plan for, not to panic about",
+             "تشفير ما بعد الكم: خطر يستدعي التخطيط لا الذعر"),
+      summary=("US government agencies and major technology companies have warned that recent AI discoveries affect the security of some cryptographic systems, and called for a faster move to new standards. We set out what is known and what is not, why this matters for companies and not only governments, and six practical steps finance leaders can start on now.",
+               "حذرت جهات حكومية أمريكية وكبرى شركات التقنية من أن اكتشافات حديثة للذكاء الاصطناعي تمس أمان بعض أنظمة التشفير، ودعت إلى تسريع الانتقال إلى معايير جديدة. نعرض في هذا المقال ما نعرفه وما لا نعرفه، ولماذا يخص الأمر الشركات وليس الحكومات وحدها، وست خطوات عملية يمكن للإدارة المالية البدء بها الآن.")),
  dict(slug="safe-agreements-startup-financing", minutes=20,
       added="2026-11-28", added_at="00:30",
       date="2026-11-28",
