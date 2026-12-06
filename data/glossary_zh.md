@@ -124,6 +124,24 @@ that uses them). Rules: CLAUDE.md, "Chinese (zh-Hans)".
 | US National Institute of Standards and Technology (NIST) / national security systems | 美国国家标准与技术研究院（NIST） / 国家安全系统 |
 | ISA 315 (Revised 2019) / IT environment / general IT controls | 《国际审计准则第 315 号（2019 年修订）》 / 信息技术环境 / 信息技术一般控制 |
 
+## Audit & Assurance page (added Dec 2026)
+
+| English | Chinese |
+|---|---|
+| Egyptian Standards on Auditing / International Standards on Auditing | 埃及审计准则 / 国际审计准则 |
+| limited assurance / assurance engagement / subject matter (other than historical financial information) | 有限保证 / 鉴证业务 / 鉴证对象（历史财务信息以外） |
+| review of interim financial statements / compilation of financial information | 中期财务报表审阅 / 财务信息代编 |
+| special-purpose framework / applicable financial reporting framework | 特殊目的编制基础 / 适用的财务报告编制基础 |
+| component materiality / components (group audit) | 组成部分重要性水平 / 组成部分 |
+| significant risk / materiality / cut-off | 特别风险 / 重要性水平 / 截止 |
+| subsequent events / going concern / written representations | 期后事项 / 持续经营 / 书面声明 |
+| tests of controls / substantive procedures / inventory count attendance / external confirmations | 控制测试 / 实质性程序 / 存货监盘 / 外部函证 |
+| engagement letter / factual findings / covenant | 业务约定书 / 事实性发现 / 约束条款 |
+| separate financial statements / eliminations / non-controlling interests / translation of foreign operations | 单独财务报表 / 内部抵销 / 非控制性权益 / 境外经营的折算 |
+| positive opinion (audit) / negative-form conclusion (review) | 以积极方式发表意见 / 以消极方式得出结论 |
+| opening balances / fixed asset register / tax provisions | 期初余额 / 固定资产登记簿 / 税务计提 |
+| quality management framework (ASA Hexagon) / ISQM 1 | 质量管理框架 / ISQM 1 (stays Latin) |
+
 ## ASA Hexagon (fixed, never change)
 
 | | Chinese |
