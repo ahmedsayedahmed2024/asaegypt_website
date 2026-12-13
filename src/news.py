@@ -34,6 +34,34 @@ REGIONS = {
 }
 
 NEWS = [
+ dict(slug="sama-raises-repo-rate-december-2026", date="2026-12-09", added="2026-12-13", added_at="04:14", category="economy", region="gcc",
+      title_en="Saudi Central Bank raises its repo rate by 25 basis points to 4.75%",
+      title_ar="البنك المركزي السعودي يرفع معدل اتفاقيات إعادة الشراء (الريبو) 25 نقطة أساس إلى 4.75%",
+      short_en="Saudi Central Bank raises repo rate to 4.75%",
+      short_ar="المركزي السعودي يرفع معدل الريبو إلى 4.75%",
+      summary_en="The Saudi Central Bank (SAMA) has raised its repo rate by 25 basis points to 4.75% and its reverse repo rate by 25 basis points to 4.25%. SAMA cited global developments and its objective of preserving monetary stability.",
+      summary_ar="رفع البنك المركزي السعودي معدل اتفاقيات إعادة الشراء (الريبو) 25 نقطة أساس إلى 4.75%، ومعدل الريبو العكسي 25 نقطة أساس إلى 4.25%. وعزا البنك قراره إلى التطورات العالمية وهدفه في المحافظة على الاستقرار النقدي.",
+      body_en=[
+          "On 9 December 2026, the Saudi Central Bank (SAMA) announced its decision to raise the repurchase agreement (repo) rate by 25 basis points to 4.75 percent.",
+          "SAMA also raised the reverse repurchase agreement (reverse repo) rate by 25 basis points to 4.25 percent.",
+          "SAMA stated that the decision was taken in light of global developments and in line with its objective of preserving monetary stability.",
+      ],
+      body_ar=[
+          "أعلن البنك المركزي السعودي، في 9 ديسمبر 2026، قراره رفع معدل اتفاقيات إعادة الشراء (الريبو) بمقدار 25 نقطة أساس إلى 4.75%.",
+          "كما رفع البنك معدل اتفاقيات إعادة الشراء المعاكس (الريبو العكسي) بمقدار 25 نقطة أساس إلى 4.25%.",
+          "وأوضح البنك أن القرار جاء في ضوء التطورات العالمية، وانسجاماً مع هدفه في المحافظة على الاستقرار النقدي.",
+      ],
+      title_zh="沙特中央银行将回购利率上调 25 个基点至 4.75%",
+      short_zh="沙特央行将回购利率上调至 4.75%",
+      summary_zh="沙特中央银行（SAMA）将回购利率上调 25 个基点至 4.75%，并将逆回购利率上调 25 个基点至 4.25%。沙特央行表示，此举是鉴于全球形势变化，并符合其维护货币稳定的目标。",
+      body_zh=[
+          "2026 年 12 月 9 日，沙特中央银行（SAMA）宣布将回购协议（回购）利率上调 25 个基点至 4.75%。",
+          "沙特央行同时将逆回购协议（逆回购）利率上调 25 个基点至 4.25%。",
+          "沙特央行表示，该决定是鉴于全球形势变化作出的，并符合其维护货币稳定的目标。",
+      ],
+      source_name_zh="沙特中央银行（SAMA）",
+      source_name="Saudi Central Bank (SAMA)",
+      source_url="https://www.sama.gov.sa/en-US/MediaCenter/News/Pages/news-1180.aspx"),
  dict(slug="egypt-urban-inflation-november-2026", date="2026-12-10", added="2026-12-11", added_at="04:15", category="economy", region="egypt",
       title_en="Egypt's annual urban headline inflation rises to 14.3% in November 2026",
       title_ar="ارتفاع المعدل السنوي للتضخم العام في الحضر بمصر إلى 14.3% في نوفمبر 2026",
