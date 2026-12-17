@@ -49,7 +49,7 @@ for x in nextdata.NEXT:
 NEWS_ZH = ('title_zh', 'short_zh', 'summary_zh', 'body_zh')  # all four, or none
 ZH_ROLES = {'Managing Partner': '管理合伙人',  # a person's job title in a Chinese byline (the name stays in Latin letters)
             'Bookkeeping Manager': '记账部经理', 'Deputy Bookkeeping Manager': '记账部副经理',
-            'Vice Chairman of the Board, Nahdet Misr Group': 'Nahdet Misr Group 董事会副主席'}
+            'Head of Internal Audit, Nahdet Misr Group': 'Nahdet Misr Group 内部审计负责人'}
 
 def zh_news(n):
     """True when a Briefing item has its Chinese text. Some but not all of it stops the build."""
