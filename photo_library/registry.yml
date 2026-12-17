@@ -276,3 +276,10 @@ photos:
   licence: CC0
   dhash: 0a0232b22b0d2bb2
   sha256: 12f377a6419cb78e5490a3782593abd65b0559313ffa65acf56acf611a59eaf4
+- used_by: article:board-audit-committee-financial-reporting
+  site: Unsplash
+  source: https://unsplash.com/photos/photo-of-dining-table-and-chairs-inside-room-eHD8Y1Znfpk
+  photographer: Nastuh Abootalebi
+  licence: Unsplash License
+  dhash: 17d7f517373fafff
+  sha256: 24f9877c36e9bc6fa983a026a5d6c52b97d6c235ccb45760537545eb78bcd939
