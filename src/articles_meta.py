@@ -50,7 +50,7 @@ ARTICLES = [
  dict(slug="board-audit-committee-financial-reporting", minutes=6,
       added="2026-12-17", added_at="08:03",
       date="2026-12-17", author_en="Waleed Anas Omara", author_ar="وليد أنس عمارة",
-      role_en="Vice Chairman of the Board, Nahdet Misr Group", role_ar="نائب رئيس مجلس الإدارة لمجموعة نهضة مصر",
+      role_en="Head of Internal Audit, Nahdet Misr Group", role_ar="رئيس قطاع المراجعة الداخلية لمجموعة نهضة مصر",
       external=True,
       category="governance",
       image=dict(focus='45% 62%', source='https://unsplash.com/photos/photo-of-dining-table-and-chairs-inside-room-eHD8Y1Znfpk', photographer='Nastuh Abootalebi', site='Unsplash', licence='Unsplash License',

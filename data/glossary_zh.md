@@ -133,7 +133,7 @@ that uses them). Rules: CLAUDE.md, "Chinese (zh-Hans)".
 | Prime Minister's Decree No. 3725 of 2025 / Minister of Investment Decree No. 166 of 2008 | 2025 年第 3725 号总理令 / 2008 年第 166 号投资部长令 |
 | Egyptian Standards on Auditing, Review and Other Assurance Engagements | 《埃及审计、审阅和其他鉴证业务准则》 |
 | State Information Service (SIS), Egypt | 埃及国家新闻总署（SIS） |
-| Vice Chairman of the Board, Nahdet Misr Group (byline) | Nahdet Misr Group 董事会副主席 |
+| Head of Internal Audit, Nahdet Misr Group (byline) | Nahdet Misr Group 内部审计负责人 |
 
 ## Audit & Assurance page (added Dec 2026)
 
