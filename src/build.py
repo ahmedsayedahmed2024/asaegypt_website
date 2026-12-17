@@ -209,6 +209,18 @@ def byline(ps, L):
         return "بقلم " + '، '.join(one[:-1]) + '، و' + one[-1]
     return "By " + ', '.join(one[:-1]) + ', and ' + one[-1]
 
+def guest_byline(a, ps, L):
+    """The byline under the title of an article by a guest author (external=True in articles_meta.py):
+    "By guest author A, Role" / «بقلم الكاتب الضيف A، Role» / "特邀作者：A，Role". Cards, the homepage hexagon and
+    /latest/ keep byline(). Other articles: byline()."""
+    if not a.get('external'):
+        return byline(ps, L)
+    if len(ps) != 1 or not ps[0][1]:
+        sys.exit(f"ERROR: article '{a['slug']}': external=True needs exactly one author with a job title")
+    author, role = ps[0]
+    return {'en': f"By guest author {author}, {role}", 'ar': f"بقلم الكاتب الضيف {author}، {role}",
+            'zh': f"特邀作者：{author}，{role}"}[L]
+
 def featured(L, slugs, from_path='/'):
     """Article cards and details, newest first. On Chinese pages only the articles that have Chinese text."""
     i = LX[L]
@@ -230,6 +242,7 @@ def featured(L, slugs, from_path='/'):
                         card_title=short,
                         reviewed_iso=a.get('reviewed'), reviewed=a.get('reviewed') and fmt_date(a['reviewed'], L),
                         summary=summary, author=author, role=role, byline=byline(ps, L),
+                        page_byline=guest_byline(a, ps, L), guest=bool(a.get('external')),
                         people=[dict(name=n, role=r) for n, r in ps],
                         date_iso=a['date'], date=fmt_date(a['date'], L), image=image_for(a, 'article', L),
                         read=read_time(minutes, L)))
