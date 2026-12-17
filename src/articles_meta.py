@@ -9,6 +9,8 @@
 #     "By A, Role A, and B, Role B" / «بقلم A، Role A، وB، Role B» / "作者：A（Role A）、B（Role B）"; the author box
 #     lists each name with its job title under it; the homepage hexagon shows the names alone ("A and B" / «A وB» / "A、B");
 #     JSON-LD "author" is a list of Person objects. Each role_en needs a Chinese job title in build.ZH_ROLES.
+#   external (optional, True): the article is signed by a guest author from outside ASA (CLAUDE.md, "Insights"):
+#     the byline is unchanged, but the JSON-LD Person has no "worksFor" (src/seo.py). Missing = ASA staff.
 #   category (a key of CATEGORIES below), title(en, ar), summary(en, ar),
 #   short (optional): (en, ar) shorter title for the homepage hexagon, cards and the email banner,
 #   seo_title (optional): (en, ar), either may be None: the title used in the page's <title> when the title is too long
@@ -41,9 +43,29 @@ CATEGORIES = {
     'ai-tech': ("AI & Technology", "الذكاء الاصطناعي والتقنية", "人工智能与技术"),
     'economy': ("Economy", "الاقتصاد", "经济"),
     'guides': ("Professional guides", "أدلة مهنية", "专业指南"),
+    'governance': ("Governance & Audit", "الحوكمة والمراجعة", "治理与审计"),
 }
 
 ARTICLES = [
+ dict(slug="board-audit-committee-financial-reporting", minutes=6,
+      added="2026-12-17", added_at="08:03",
+      date="2026-12-17", author_en="Waleed Anas Omara", author_ar="وليد أنس عمارة",
+      role_en="Vice Chairman of the Board, Nahdet Misr Group", role_ar="نائب رئيس مجلس الإدارة لمجموعة نهضة مصر",
+      external=True,
+      category="governance",
+      image=dict(focus='45% 62%', source='https://unsplash.com/photos/photo-of-dining-table-and-chairs-inside-room-eHD8Y1Znfpk', photographer='Nastuh Abootalebi', site='Unsplash', licence='Unsplash License',
+                 alt_en='An empty meeting room with a long wooden table, pink chairs and tall windows letting in sunlight',
+                 alt_ar='قاعة اجتماعات خالية بطاولة خشبية طويلة وكراسٍ وردية ونوافذ زجاجية عالية يدخل منها ضوء الشمس'),
+      seo_title=("Board and Audit Committee Duties in Financial Reporting",
+                 "مسؤولية مجلس الإدارة ولجنة المراجعة عن التقارير المالية"),
+      seo_desc=("Who answers for an Egyptian company's financial statements? We set out the distinct roles of the board, the audit committee and the auditor, and how they fit.",
+                "من المسؤول عن القوائم المالية في الشركة المصرية؟ نوضح الأدوار المستقلة لمجلس الإدارة ولجنة المراجعة ومراقب الحسابات، وكيف تتكامل لتحقيق جودة المراجعة."),
+      title=("Board and audit committee responsibility for financial reporting: from governance to audit quality",
+             "مسؤولية مجلس الإدارة ولجنة المراجعة عن التقارير المالية: من الحوكمة إلى جودة المراجعة"),
+      short=("The board, the audit committee and audit quality",
+             "مجلس الإدارة ولجنة المراجعة وجودة المراجعة"),
+      summary=("The quality of financial statements is not decided when the board approves them, but in the judgements management makes throughout the year. We set out how responsibility is shared between the board, the audit committee and the auditor in Egyptian companies, and how good governance creates the conditions for a high-quality audit.",
+               "لا تبدأ جودة القوائم المالية عند اعتمادها، بل في الأحكام التي تتخذها الإدارة طوال العام. يتناول المقال توزيع المسؤوليات بين مجلس الإدارة ولجنة المراجعة ومراقب الحسابات في الشركات المصرية، وكيف تهيئ الحوكمة الجيدة الظروف لمراجعة عالية الجودة.")),
  dict(slug="post-quantum-cryptography-plan-not-panic", minutes=5,
       added="2026-12-04", added_at="17:31",
       date="2026-12-04", author_en="Ahmed Sayed Ahmed", author_ar="أحمد سيد أحمد",

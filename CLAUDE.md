@@ -212,6 +212,7 @@ It refuses a photo already used (same source URL or the same image, even resized
 - `short` (optional, `(en, ar)`): a shorter title used in the homepage hexagon, the cards and the email banner; the article page keeps the full title.
 - `seo_title` (optional, `(en, ar)`): a shorter title for `<title>` only, when the article's title is too long for search results (see "SEO, AI search and sharing").
 - `seo_desc` (optional, `(en, ar)`): a meta description in whole sentences, only when the summary's first sentence is over 160 characters (see "SEO, AI search and sharing").
+- Guest authors: an article may be signed by an author outside ASA (first: Waleed Anas Omara, Vice Chairman of the Board, Nahdet Misr Group, 17 Dec 2026). The byline shows the name and the job title Ahmed approves; the JSON-LD Person has no `worksFor` (flag `external=True`). The category `governance` (Governance & Audit / الحوكمة والمراجعة / 治理与审计) holds governance and audit articles.
 
 ## Reference guides
 - A reference guide is an Insights article with a long, structured body: "The Institutions Behind the Global Accounting and Auditing Profession" (`/insights/global-accounting-auditing-institutions/`). Its entry in `ART` has `guide=True`; its approved text is in `src/guide_en.py` / `guide_ar.py` (never rewrite it); `src/guide.py` builds the page (`templates/guide.html`, `public/assets/js/guide.js`).

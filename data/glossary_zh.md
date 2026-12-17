@@ -123,6 +123,17 @@ that uses them). Rules: CLAUDE.md, "Chinese (zh-Hans)".
 | US National Security Agency (NSA) / Cybersecurity and Infrastructure Security Agency (CISA) / Office of the National Cyber Director | 美国国家安全局（NSA） / 网络安全和基础设施安全局（CISA） / 国家网络总监办公室 |
 | US National Institute of Standards and Technology (NIST) / national security systems | 美国国家标准与技术研究院（NIST） / 国家安全系统 |
 | ISA 315 (Revised 2019) / IT environment / general IT controls | 《国际审计准则第 315 号（2019 年修订）》 / 信息技术环境 / 信息技术一般控制 |
+| Governance & Audit (Insights category) | 治理与审计 |
+| board of directors / audit committee / general meeting / founders | 董事会 / 审计委员会 / 股东大会 / 发起人 |
+| auditor (of a company, Egypt: مراقب الحسابات) / unmodified opinion | 审计师 / 无保留意见 |
+| executive management / finance function / corrective action / internal control findings | 执行管理层 / 财务部门 / 整改措施 / 内部控制发现事项 |
+| joint stock company / partnership limited by shares / limited liability company | 股份有限公司 / 股份两合公司 / 有限责任公司 |
+| Companies Law (Law No. 159 of 1981) / Law No. 159 of 1981 | 《公司法》（1981 年第 159 号法律） / 1981 年第 159 号法律 |
+| Egyptian Code of Corporate Governance / corporate governance / listing rules / listed company / sector rules | 《埃及公司治理准则》 / 公司治理 / 上市规则 / 上市公司 / 行业规则 |
+| Prime Minister's Decree No. 3725 of 2025 / Minister of Investment Decree No. 166 of 2008 | 2025 年第 3725 号总理令 / 2008 年第 166 号投资部长令 |
+| Egyptian Standards on Auditing, Review and Other Assurance Engagements | 《埃及审计、审阅和其他鉴证业务准则》 |
+| State Information Service (SIS), Egypt | 埃及国家新闻总署（SIS） |
+| Vice Chairman of the Board, Nahdet Misr Group (byline) | Nahdet Misr Group 董事会副主席 |
 
 ## Audit & Assurance page (added Dec 2026)
 
