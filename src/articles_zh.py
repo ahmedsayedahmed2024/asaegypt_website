@@ -13,7 +13,8 @@
 
 AX = dict(toc="本文目录", key="要点", published="发布于", updated="最后更新",
           disc="本文仅供一般参考，不构成专业意见。各项门槛、税率和程序可能发生变化，采取行动前，请与我们联系或查阅最新的官方资料。",
-          more="更多洞察")
+          more="更多洞察",
+          guest="特邀作者", guest_views="本文观点仅代表作者本人。")
 
 ART_ZH = {
 'board-audit-committee-financial-reporting': dict(

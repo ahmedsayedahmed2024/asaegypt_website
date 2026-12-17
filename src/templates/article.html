@@ -7,7 +7,7 @@
     <p class="kicker">{{ A.tag }}</p>
     <h1>{{ A.title }}</h1>
     <p class="lead">{{ A.summary }}</p>
-    <div class="meta"><span>{{ I('FaUserTie') }}{{ A.byline }}</span><span>{{ I('FaNewspaper') }}<time datetime="{{ A.date_iso }}">{{ A.date }}</time></span><span>{{ I('FaClock') }}{{ A.read }}</span></div>
+    <div class="meta"><span>{{ I('FaUserTie') }}{{ A.page_byline }}</span><span>{{ I('FaNewspaper') }}<time datetime="{{ A.date_iso }}">{{ A.date }}</time></span><span>{{ I('FaClock') }}{{ A.read }}</span></div>
   </div>
 </section>{% if A.image %}
 {{ m.img_band(A.image) }}{% endif %}
@@ -28,7 +28,7 @@
         {% elif b[0]=='table' %}<div class="tbl"><table><thead><tr>{% for c in b[1] %}<th>{{ c }}</th>{% endfor %}</tr></thead><tbody>{% for r in b[2] %}<tr>{% for c in r %}<td>{{ c }}</td>{% endfor %}</tr>{% endfor %}</tbody></table></div>
         {% endif %}
       {% endfor %}
-      <div class="author"><span class="hx" style="width:64px;height:56px;font-size:22px">{{ I('FaPeopleGroup') }}</span><div>{% for p in A.people %}<b>{{ p.name }}</b>{% if p.role %}<span>{{ p.role }}</span>{% endif %}{% endfor %}<span>{{ AX.published }} <time datetime="{{ A.date_iso }}">{{ A.date }}</time></span><span>{{ AX.updated }} <time datetime="{{ A.reviewed_iso or A.date_iso }}">{{ A.reviewed or A.date }}</time></span></div></div>
+      <div class="author"><span class="hx" style="width:64px;height:56px;font-size:22px">{{ I('FaUserTie' if A.guest else 'FaPeopleGroup') }}</span><div>{% if A.guest %}<p class="kicker">{{ AX.guest }}</p>{% endif %}{% for p in A.people %}<b>{{ p.name }}</b>{% if p.role %}<span>{{ p.role }}</span>{% endif %}{% endfor %}{% if A.guest %}<span class="guest-views">{{ AX.guest_views }}</span>{% endif %}<span>{{ AX.published }} <time datetime="{{ A.date_iso }}">{{ A.date }}</time></span><span>{{ AX.updated }} <time datetime="{{ A.reviewed_iso or A.date_iso }}">{{ A.reviewed or A.date }}</time></span></div></div>
       <p class="disc">{{ AX.disc }}</p>
     </article>
   </div>

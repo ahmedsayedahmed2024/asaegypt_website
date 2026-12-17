@@ -1,6 +1,7 @@
 AX = dict(toc="In this article", key="Key takeaways", published="Published", updated="Last updated",
           disc="This article is for general information only and does not constitute professional advice. Thresholds, rates and procedures change — please contact us or refer to the latest official sources before acting.",
-          more="More insights")
+          more="More insights",
+          guest="Guest author", guest_views="The views in this article are the author's own.")
 
 ART = {
 'board-audit-committee-financial-reporting': dict(
