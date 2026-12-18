@@ -34,6 +34,38 @@ REGIONS = {
 }
 
 NEWS = [
+ dict(slug="egypt-shams-al-sinaa-factory-rooftop-solar-financing", date="2026-12-17", added="2026-12-18", added_at="04:13", category="economy", region="egypt",
+      title_en="Egypt launches Shams Al-Sinaa initiative to finance rooftop solar plants for factories",
+      title_ar="مصر تطلق مبادرة «شمس الصناعة» لتمويل محطات طاقة شمسية على أسطح المصانع",
+      short_en="Egypt finances rooftop solar plants for factories",
+      short_ar="مبادرة «شمس الصناعة» لتمويل الطاقة الشمسية للمصانع",
+      summary_en="Egypt's Ministries of Industry and Finance have presented Shams Al-Sinaa, an initiative to finance solar plants totalling 1,000 MW on factory rooftops for 7,000 factories. Bank loans carry a reduced rate, currently 14%, over five years.",
+      seo_desc_en="Egypt's Ministries of Industry and Finance presented Shams Al-Sinaa, an initiative to finance 1,000 MW of rooftop solar plants for 7,000 factories.",
+      summary_ar="استعرض وزيرا الصناعة والمالية في مصر مبادرة «شمس الصناعة» لتمويل محطات طاقة شمسية بإجمالي 1000 ميجاوات على أسطح المصانع لخدمة 7 آلاف مصنع. وتُموَّل المحطات بقروض مصرفية بسعر عائد مخفض يبلغ حالياً 14% على مدار 5 أعوام.",
+      body_en=[
+          "On 17 December 2026, Egypt's Ministry of Finance reported that the Minister of Industry and the Minister of Finance held a press conference to present the details of Shams Al-Sinaa, an initiative to finance solar power plants totalling 1,000 MW on factory rooftops. The plants will serve 7,000 factories across industrial sectors on a self-consumption basis.",
+          "The initiative will be financed through the banking sector as concessional loans at a reduced rate, currently 14%, over five years. Where a loan runs longer than five years, the rate applied by banks applies to the period after the first five years. The maximum financing under the initiative is EGP 100 million per client and EGP 200 million per client and its related parties; any amount above the maximum carries the rate applied by banks. Financing is subject to the lending bank's credit assessment.",
+          "A factory may either obtain financing directly from a bank to build the plant for its own account, or use a developer model, contracting a specialised company qualified by the New and Renewable Energy Authority to finance, design, build, operate and maintain the plant for the factory, under a 20-year power purchase agreement between the company and the factory.",
+          "According to the two Ministers, the financing programme is designed so that clients pay nothing until savings from switching to renewable electricity are achieved, and the initiative targets annual savings of USD 150 million to USD 300 million in the gas import bill, based on the global price of liquefied natural gas. Factories can apply through the initiative's page on the Ministry of Industry's initiatives platform.",
+      ],
+      body_ar=[
+          "نشرت وزارة المالية المصرية، في 17 ديسمبر 2026، أن وزيري الصناعة والمالية عقدا مؤتمراً صحفياً لاستعراض تفاصيل مبادرة «شمس الصناعة» لتمويل تنفيذ محطات طاقة شمسية بإجمالي 1000 ميجاوات على أسطح المصانع، لخدمة 7 آلاف مصنع في مختلف القطاعات الصناعية بنظام الاستهلاك الذاتي.",
+          "ويجري تمويل المبادرة من خلال القطاع المصرفي في صورة قروض ميسرة بسعر عائد مخفض يبلغ حالياً 14% على مدار 5 أعوام، وإذا زادت مدة القرض على 5 سنوات يسري سعر العائد المطبق في البنوك على المدة التالية لأول 5 أعوام. ويبلغ الحد الأقصى للتمويل في إطار المبادرة 100 مليون جنيه للعميل الواحد، و200 مليون جنيه للعميل الواحد والأطراف المرتبطة به، ويسري سعر العائد المطبق في البنوك على ما يتجاوز الحد الأقصى. ويخضع التمويل للتقييم الائتماني للبنك المموِّل.",
+          "وتتيح المبادرة للمصنع أن يحصل على التمويل مباشرةً من البنك لتنفيذ المحطة لحسابه الخاص، أو أن يستفيد من نموذج المطوّر بالتعاقد مع شركة متخصصة مؤهلة من هيئة تنمية واستخدام الطاقة الجديدة والمتجددة، تتولى تمويل المحطة وتصميمها وإنشاءها وتشغيلها وصيانتها لصالح المصنع، بموجب عقد لشراء الطاقة بين الشركة والمصنع مدته 20 عاماً.",
+          "ووفقاً للوزيرين، يضمن البرنامج التمويلي ألا يسدد العملاء أي مبالغ أو يتحملوا أي أعباء إلا بعد تحقيق وفورات من التحول إلى إنتاج الكهرباء من الطاقة الجديدة والمتجددة، وتستهدف المبادرة تحقيق وفر سنوي يتراوح بين 150 و300 مليون دولار في فاتورة استيراد الغاز وفقاً للسعر العالمي للغاز المسال. ويمكن للمصانع تقديم طلباتها عبر صفحة المبادرة على منصة مبادرات وزارة الصناعة.",
+      ],
+      title_zh="埃及推出“工业太阳”倡议，为工厂屋顶太阳能电站提供融资",
+      short_zh="埃及为工厂屋顶太阳能电站提供融资",
+      summary_zh="埃及工业部长和财政部长介绍了“工业太阳”（Shams Al-Sinaa）倡议，为总装机 1000 兆瓦的工厂屋顶太阳能电站提供融资，服务 7000 家工厂。银行贷款执行优惠利率，目前为 14%，期限 5 年。",
+      body_zh=[
+          "2026 年 12 月 17 日，埃及财政部发布消息称，工业部长和财政部长举行新闻发布会，介绍“工业太阳”（Shams Al-Sinaa）倡议的具体内容。该倡议为总装机 1000 兆瓦的工厂屋顶太阳能电站提供融资，以自发自用方式服务各工业领域的 7000 家工厂。",
+          "倡议通过银行体系以优惠贷款形式提供融资，优惠利率目前为 14%，期限 5 年；贷款期限超过 5 年的，前 5 年之后的期间适用银行通行利率。倡议项下的融资上限为单一客户 1 亿埃及镑、单一客户及其关联方合计 2 亿埃及镑，超出上限的部分适用银行通行利率。融资须经贷款银行信用评估。",
+          "工厂可以直接向银行申请融资，自行建设电站；也可以采用开发商模式，与经埃及新能源和可再生能源管理局认定资质的专业公司签约，由其为工厂融资、设计、建设、运营和维护电站，双方签订为期 20 年的购电协议。",
+          "两位部长表示，该融资方案确保客户在实现改用新能源和可再生能源发电所带来的节约之前无需支付任何款项或承担任何负担；按照液化天然气国际价格计算，倡议目标是每年节省 1.5 亿至 3 亿美元的天然气进口支出。工厂可通过工业部倡议平台上的倡议页面提交申请。",
+      ],
+      source_name_zh="埃及财政部",
+      source_name="Ministry of Finance, Egypt",
+      source_url="https://mof.gov.eg/ar/media/press-releases/news-110"),
  dict(slug="issb-stating-compliance-educational-material", date="2026-12-15", added="2026-12-17", added_at="04:13", category="standards", region="global",
       title_en="ISSB publishes educational material on stating compliance with ISSB Standards",
       title_ar="مجلس معايير الاستدامة الدولية ينشر مادة تعليمية بشأن بيان الالتزام بمعايير ISSB",
