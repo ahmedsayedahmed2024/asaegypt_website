@@ -283,3 +283,10 @@ photos:
   licence: Unsplash License
   dhash: 17d7f517373fafff
   sha256: 24f9877c36e9bc6fa983a026a5d6c52b97d6c235ccb45760537545eb78bcd939
+- used_by: news:cbe-holds-policy-rates-december-2026
+  site: StockSnap
+  source: https://stocksnap.io/photo/building-perspective-HZT7MU3I7S
+  photographer: The Building Envelope
+  licence: CC0
+  dhash: 3f3d36b6b3973777
+  sha256: 2cd5ce4a3781174bc4b7bcd71fd732713fe643b714614ce2667d5086a5efd5ce
