@@ -34,6 +34,38 @@ REGIONS = {
 }
 
 NEWS = [
+ dict(slug="egypt-tax-policy-document-q1-2027", date="2026-12-27", added="2026-12-30", added_at="04:15", category="tax", region="egypt",
+      title_en="Egypt's Ministry of Finance: tax policy document to be put forward for discussion in Q1 2027",
+      title_ar="وزارة المالية: طرح وثيقة السياسات الضريبية للنقاش في الربع الأول من 2027",
+      short_en="Tax policy document up for discussion in Q1 2027",
+      short_ar="وثيقة السياسات الضريبية للنقاش في الربع الأول من 2027",
+      summary_en="Egypt's Minister of Finance said the tax policy document will be put forward for discussion in the first quarter of 2027. He also said that 240,000 taxpayers have voluntarily joined the simplified tax regime, more than 40,000 of them new taxpayers.",
+      summary_ar="أعلن وزير المالية أن وثيقة السياسات الضريبية ستُطرح للنقاش في الربع الأول من عام 2027. وأشار إلى أن 240 ألف ممول انضموا طواعيةً إلى النظام الضريبي المبسط، منهم أكثر من 40 ألف ممول جديد.",
+      seo_desc_ar="أعلن وزير المالية أن وثيقة السياسات الضريبية ستُطرح للنقاش في الربع الأول من 2027، وأن 240 ألف ممول انضموا طواعيةً إلى النظام الضريبي المبسط.",
+      body_en=[
+          "On 27 December 2026, Egypt's Ministry of Finance reported remarks by the Minister of Finance at two meetings in Alexandria, with the Chamber of Commerce and the Businessmen's Association. The Minister said the tax policy document will be put forward for discussion in the first quarter of 2027, reflecting the direction of simplification, facilitation, tax certainty and lower burdens.",
+          "According to the Minister, 240,000 taxpayers have voluntarily joined the simplified tax regime, including more than 40,000 new taxpayers. The Ministry aims to extend the tax excellence card to about 600 additional companies.",
+          "On customs, the Minister said the Ministry looks forward to the Customs Facilitation Law being passed before the end of 2026, and is targeting reforms and facilitation to reduce the time and cost of trade. He referred to modern risk management, a framework that allows advance customs release, and facilitation for temporary admission.",
+          "The Minister also said that payment of the cash portion of exporters' arrears is ahead of target and will be completed in less than four years, and that the Ministry is working to speed up settlement of the 50% non-cash portion through new procedures to be announced soon.",
+      ],
+      body_ar=[
+          "نشرت وزارة المالية المصرية، في 27 ديسمبر 2026، تصريحات وزير المالية خلال لقاءين في الإسكندرية بالغرفة التجارية وجمعية رجال الأعمال. وأكد الوزير أن وثيقة السياسات الضريبية ستُطرح للنقاش في الربع الأول من عام 2027، لتعكس مسار التبسيط والتسهيل واليقين الضريبي وخفض الأعباء.",
+          "وأوضح الوزير أن 240 ألف ممول انضموا طواعيةً إلى النظام الضريبي المبسط، منهم أكثر من 40 ألف ممول جديد، وأن الوزارة تستهدف زيادة عدد المستفيدين من كارت التميز الضريبي بنحو 600 شركة إضافية.",
+          "وفي الشأن الجمركي، أشار الوزير إلى التطلع لإقرار قانون التسهيلات الجمركية قبل نهاية عام 2026، واستهداف إصلاحات وتسهيلات تخفض زمن التجارة وتكلفتها، من خلال إدارة مخاطر عصرية وإطار يتيح الإفراج الجمركي المسبق، وتسهيلات في نظام السماح المؤقت.",
+          "وذكر الوزير كذلك أن سداد الجزء النقدي من متأخرات المصدرين يسير أسرع من المستهدف وسيكتمل قبل أربع سنوات، وأن الوزارة تعمل على تسريع تسوية نسبة الـ50% غير النقدية من هذه المتأخرات بإجراءات جديدة ستُعلَن قريباً.",
+      ],
+      title_zh="埃及财政部：税收政策文件将于 2027 年第一季度提交讨论",
+      short_zh="税收政策文件将于 2027 年一季度提交讨论",
+      summary_zh="埃及财政部长表示，税收政策文件将于 2027 年第一季度提交讨论。他还表示，已有 24 万名纳税人自愿加入简易税制，其中新纳税人超过 4 万名。",
+      body_zh=[
+          "2026 年 12 月 27 日，埃及财政部发布了财政部长在亚历山大与商会及企业家协会举行的两场会议上的讲话。部长表示，税收政策文件将于 2027 年第一季度提交讨论，体现简化、便利、税收确定性和减轻负担的方向。",
+          "据部长介绍，已有 24 万名纳税人自愿加入简易税制，其中新纳税人超过 4 万名。财政部目标是将税收优秀卡的受益范围扩大至约 600 家新增企业。",
+          "在海关方面，部长表示，财政部期待《海关便利法》在 2026 年底前获得通过，并致力于通过改革和便利措施降低贸易的时间和成本。他提到现代化风险管理、允许海关提前放行的框架，以及暂准进口方面的便利措施。",
+          "部长还表示，出口商欠款中现金部分的偿付进度快于目标，将在四年内完成；财政部正努力通过即将公布的新程序，加快结算其余 50% 的非现金部分。",
+      ],
+      source_name_zh="埃及财政部",
+      source_name="Ministry of Finance, Egypt",
+      source_url="https://mof.gov.eg/ar/media/press-releases/news-124"),
  dict(slug="eta-2026-payroll-annual-settlement-return", date="2026-12-24", added="2026-12-25", added_at="04:13", category="tax", region="egypt",
       title_en="Egyptian Tax Authority: annual payroll tax settlement returns for 2026 due by 31 January",
       title_ar="مصلحة الضرائب المصرية: تقديم إقرار التسوية السنوية لضريبة المرتبات عن 2026 حتى 31 يناير",
